@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>BASE</title>
+    <link rel="stylesheet" href="/static/css.css">
+</head>
+<body>
+<h1>BASE</h1>
+<a href="{{url_for('index')}}">Index</a><br>
+<a href="{{url_for('get_pessoas')}}">PESSOAS</a><br>
+<a href="{{url_for('post_pessoa')}}">Criar Pessoa</a><br>
+
+{% for mensagem in get_flashed_messages() %}
+    {{mensagem}}
+{% endfor %}
+
+{% block conteudo %}
+
+
+{% endblock conteudo %}
+</body>
+</html>

@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+
+{% block conteudo %}
+<h1>Criar pessoas</h1>
+<form action="{{url_for('post_pessoa')}}" method="post">
+    <label >
+        Nome:
+        <input type="text" name="form_nome">
+    </label>
+    <label >
+        Sobrenome:
+        <input type="text" name="form_sobrenome">
+    </label>
+    <label >
+        CPF:
+        <input type="text" name="form_cpf">
+    </label>
+    <button type="submit">
+        SALVAR
+    </button>
+</form>
+{% endblock conteudo %}

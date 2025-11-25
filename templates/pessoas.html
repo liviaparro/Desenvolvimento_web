@@ -1,0 +1,34 @@
+{% extends 'base.html' %}
+
+{% block conteudo %}
+<h1>Pessoas</h1>
+<a href="{{url_for('index')}}">Index</a>
+
+{% for pessoa in var_pessoas %}
+<div>
+    Nome: {{pessoa.nome}}
+    <br>
+    id: {{pessoa.id}}
+    <a href="{{url_for('editar_pessoa', var_id = pessoa.id) }}">[[Editor]]</a>
+    ##
+    <a href="{{url_for('detalhes_pessoa', var_id = pessoa.id) }}">[[Detalhes]]</a>
+</div>
+
+
+
+
+
+
+
+# Nome : {{pessoa.nome}} - Sobrenome : {{pessoa.sobrenome}} - CPF : {{pessoa.cpf}}<br>
+# {% endfor %}
+
+
+# {% endblock conteudo %}
+
+
+
+# {% extends 'base.html' %}
+
+# {% block conteudo %}
+

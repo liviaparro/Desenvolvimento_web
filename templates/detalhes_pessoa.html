@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+
+{% block conteudo %}
+<h1>Detalhes</h1>
+    <div>Nome: {{ var_detalhes.nome }} {{ var_detalhes.sobrenome}}</div>
+    <div>CPF: {{ var_detalhes.cpf}}</div>
+    <div><a href="{{ url_for('editar_pessoa', var_id= var_detalhes.cpf)}}">[[Editar]]</a></div>
+    <div><a href="{{ url_for('index')}}">[[Home]]</a></div>
+
+{% endblock conteudo %}
